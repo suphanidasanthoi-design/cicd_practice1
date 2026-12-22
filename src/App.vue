@@ -116,6 +116,7 @@ import PlaceCard from './components/PlaceCard.vue'
     </footer>
 
   </div>
+  <PlaceCard />
 </template>
 
 <style scoped>

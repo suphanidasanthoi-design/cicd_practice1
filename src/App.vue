@@ -114,7 +114,7 @@ import PlaceCard from './components/PlaceCard.vue'
     <footer>
       <p>© 2026 NAN TRAVEL | เว็บไซต์แนะนำการท่องเที่ยวจังหวัดน่าน</p>
     </footer>
-
+    <PlaceCard/>
   </div>
 </template>
 

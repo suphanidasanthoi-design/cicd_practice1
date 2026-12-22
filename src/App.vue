@@ -93,7 +93,7 @@ import PlaceCard from './components/PlaceCard.vue'
           <img src="https://images.unsplash.com/photo-1448375240586-882707db888b?w=800" alt="หมู่บ้านสะปัน">
           <div class="card-content">
             <h3>หมู่บ้านสะปัน</h3>
-            <p>หมู่บ้านกลางหุบเขา ชมทุ่งนา สายหมอก และน้ำตกที่สวยงาม</p>
+            <p>หมู่บ้านกลางหุบเขา ชมทุ่งนา สายหมอก น้ำตกที่สวยงาม</p>
           </div>
         </div>
 

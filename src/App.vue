@@ -1,4 +1,6 @@
-
+<script setup>
+import PlaceCard from './components/PlaceCard.vue'
+</script>
 <template>
   <div class="website">
 

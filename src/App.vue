@@ -8,7 +8,7 @@ import PlaceCard from './components/PlaceCard.vue'
     <nav class="navbar">
       <div class="logo">NAN <span>TRAVEL</span></div>
       <div class="menu">
-        <a href="#home">หน้าแรก</a>
+        <a href="#home">หน้าgregแรก</a>
         <a href="#places">สถานที่ท่องเที่ยว</a>
         <a href="#about">ผู้จัดทำ</a>
       </div>
